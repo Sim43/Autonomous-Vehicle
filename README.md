@@ -19,14 +19,6 @@ This project demonstrates end-to-end autonomous vehicle development, from traini
 ---
 
 
-## 📊 Presentation
-
-**[📄 View Full Presentation](https://drive.google.com/file/d/1id-O2ufc2Q-v6Jwf3EZD7nZkNPAcpKyP/view?usp=sharing)**
-
-Complete project presentation covering architecture, methodology, training process, and real-world deployment.
-
----
-
 ## 📁 Project Structure
 
 ```
