@@ -18,15 +18,6 @@ This project demonstrates end-to-end autonomous vehicle development, from traini
 
 ---
 
-### Realtime Car in Action
-
-[![Realtime Autonomous Vehicle](assets/real_thumbnail.png)](https://drive.google.com/file/d/1id-O2ufc2Q-v6Jwf3EZD7nZkNPAcpKyP/view?usp=sharing)
-
-**[▶️ Watch Full Video](https://drive.google.com/file/d/1id-O2ufc2Q-v6Jwf3EZD7nZkNPAcpKyP/view?usp=sharing)**
-
-*Video: Real-time autonomous vehicle system in action, using camera-based lane detection and object detection with ESP32 motor control.*
-
----
 
 ## 📊 Presentation
 
